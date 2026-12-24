@@ -1,0 +1,13 @@
+Inaka Kurashi: Life on a Southern Island (PS2) - English translation v1.0 - SHA-1 checksums
+
+The release download
+85d999d6d5160cae18bb780b4ce1c12f8007cfc1  InakaKurashi-EN-v1.0.zip
+
+Files inside the zip
+e6a6fd7124abfa4cb47118eba4af93fb4918bd8e  InakaKurashi-EN-v1.0.xdelta
+
+Your original files
+5d4792869186d6050601423588fa252d3eef693a  Inaka Kurashi - Minami no Shima no Monogatari (Japan).bin
+
+After patching
+c5ab6c35ae266ead86767699d7b7d38e796f6119  Inaka Kurashi - Minami no Shima no Monogatari (English).bin

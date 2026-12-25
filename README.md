@@ -99,7 +99,6 @@ text. Nothing about the story, the events or the rules was changed.
 
 ## Not translated
 
-- The voices. The spoken lines stay in Japanese, with the English in the subtitles.
 - Shop and inn signs, a hanging scroll and the boat's name, which are part of the scenery.
 - The shaman's chant at the festival, which has no subtitle in the original either.
 - The ending song, Nada Sousou.
